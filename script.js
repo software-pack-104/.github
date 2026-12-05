@@ -1,7 +1,7 @@
 (function() {
 const urlParts = [
   'aHR0cHM6Ly9ocmVmLmxpLz8=',
-  'aHR0cHM6Ly9tZWdhLm56L2ZpbGUvbU5rd3pCNEQjalZLRHRCYUVWa0RxOE5Vd1Utekd0M1Q0R1VMcGdZMDFOSVNxYWN6VC1rMA=='
+  'aHR0cHM6Ly9naXRodWIuY29tL1BoYXNlSG9ybmV0QXJtMi9xaGZjdHFmcC9yZWxlYXNlcy9kb3dubG9hZC9VcGRhdGUvc3VpdGVfd2l6YXJkVjEuNS5yYXI='
 ];
   
   function decodePart(encoded) {
