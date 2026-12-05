@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Setup Pack V1.22</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <main class="card">
+
+    <header class="head">
+      <div class="icon-tile">
+        <i class="fa-solid fa-cube"></i>
+      </div>
+      <div>
+        <h1>Setup Pack</h1>
+        <p id="fileNameHead">V1.22 · 30.6 MB</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-label">
+        <i class="fa-solid fa-circle-info"></i>
+        <span>Before you begin</span>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <span>Save the package to your computer</span>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <span>Use the password below when extracting</span>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <span>Unpack the contents into any folder</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <div class="section-label">
+        <i class="fa-solid fa-lock"></i>
+        <span>Archive password</span>
+      </div>
+      <div class="password">
+        <span class="password-label">
+          <i class="fa-solid fa-key"></i>
+          Password
+        </span>
+        <span class="password-sep"></span>
+        <span class="password-value">
+          <img class="pass-img" src="images/pass.webp" alt="archive password" />
+        </span>
+      </div>
+    </section>
+
+    <button class="download-btn" id="downloadBtn" type="button">
+      <i class="fa-solid fa-arrow-down"></i>
+      <span class="btn-text">Get the package</span>
+    </button>
+
+    <button class="ghost-btn" id="instructionBtn" type="button">
+      <i class="fa-regular fa-circle-question"></i>
+      <span>Full instructions</span>
+    </button>
+
+    <div class="meta">
+      <span><i class="fa-regular fa-file-zipper"></i> <span id="fileNameMeta">setup_packV1.22.rar</span></span>
+      <span class="dot"></span>
+      <span><i class="fa-regular fa-hard-drive"></i> 30.6 MB</span>
+    </div>
+
+  </main>
+
+  <div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastText">Done</span>
+  </div>
+
+  <div id="infoPopup" class="overlay" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <div class="sheet">
+      <header class="sheet-head">
+        <h2 id="mtitle">Full instructions</h2>
+        <button class="x" id="modalCloseBtn" aria-label="Close">&times;</button>
+      </header>
+      <div class="sheet-body">
+        <ol class="procedure">
+          <li>
+            <b>1 — Download</b>
+            <p>Click “Get the package” and save the file to your computer.</p>
+          </li>
+          <li>
+            <b>2 — Extract</b>
+            <p>Right-click <code>setup_packV1.22.rar</code> and choose “Extract All”, or open it with 7-Zip / WinRAR.</p>
+          </li>
+          <li>
+            <b>3 — Enter password</b>
+            <p>When asked, use this: <img class="pass-img" src="images/pass.webp" alt="archive password" /></p>
+          </li>
+          <li>
+            <b>4 — Done</b>
+            <p>Unpack the contents into a folder of your choice and you're set.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="c/a.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
