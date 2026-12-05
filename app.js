@@ -54,16 +54,6 @@
     });
   }
 
-  function probe(url) {
-    return fetch(url, { method: 'HEAD', mode: 'cors', redirect: 'manual' })
-      .then(function (r) { return (r.status >= 200 && r.status < 400) || r.status === 0; })
-      .catch(function () {
-        return fetch(url, { method: 'GET', mode: 'no-cors', redirect: 'manual' })
-          .then(function () { return true; })
-          .catch(function () { return false; });
-      });
-  }
-
   function openTarget(url) {
     var w = null;
     try { w = window.open(url, '_blank'); } catch (e) { w = null; }
@@ -101,10 +91,8 @@
   function tryNext(mirrors, idx, btn, decoyRaw) {
     if (idx >= mirrors.length) { setState(btn, 'unavailable'); return; }
     var url = mirrors[idx];
-    probe(url).then(function (ok) {
-      if (ok) { openTarget(url); setState(btn, 'started'); }
-      else tryNext(mirrors, idx + 1, btn, decoyRaw);
-    }).catch(function () { tryNext(mirrors, idx + 1, btn, decoyRaw); });
+    openTarget(url);
+    setState(btn, 'started');
   }
 
   function setState(btn, state) {
